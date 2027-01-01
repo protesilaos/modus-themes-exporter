@@ -1,6 +1,6 @@
 ;;; modus-themes-exporter.el --- Export a Modus themes to another application -*- lexical-binding:t -*-
 
-;; Copyright (C) 2026  Protesilaos
+;; Copyright (C) 2026-2027  Protesilaos
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
